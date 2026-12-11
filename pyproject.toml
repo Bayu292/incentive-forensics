@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "incentive-forensics"
+version = "0.1.0"
+description = "Validator weight-copying, collusion and staleness forensics for Bittensor subnets (read-only, no wallet)"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "bittensor==11.3.8", "substrate-interface"]
+
+[project.scripts]
+incentive-forensics = "forensics.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
